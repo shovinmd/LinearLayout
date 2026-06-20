@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">LinearLayout</string>
+    <string name="title_student_details">Student Details</string>
+    <string name="hint_name">Enter Name</string>
+    <string name="hint_roll">Enter Roll Number</string>
+    <string name="button_submit">Submit</string>
+    <string name="button_clear">Clear</string>
+</resources>
